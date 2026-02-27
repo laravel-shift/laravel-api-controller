@@ -1,59 +1,59 @@
 {
-  "name": "phpsa/laravel-api-controller",
-  "description": "A laravel api base controller with basic CRUD mapped to the model ",
-  "license": "MIT",
-  "keywords": [
-    "laravel",
-    "api",
-    "controller"
-  ],
-  "type": "library",
-  "authors": [
-    {
-      "name": "Craig G Smith",
-      "email": "vxdhost@gmail.com"
-    }
-  ],
-  "require": {
-    "php": "^8.1",
-    "laravel/framework": "^10.0|^11.0|^12.0"
-  },
-  "require-dev": {
-    "doctrine/dbal": ">=2.3",
-    "dedoc/scramble": "^0.12.6",
-    "mockery/mockery": "^1.0",
-    "larastan/larastan": "^2.0|^3.0",
-    "orchestra/testbench": "^8.0|^9.0|^10.0",
-    "phpunit/phpunit": "^9.5|^10.0"
-  },
-  "autoload": {
-    "psr-4": {
-      "Phpsa\\LaravelApiController\\": "src"
-    }
-  },
-  "autoload-dev": {
-    "psr-4": {
-      "Phpsa\\LaravelApiController\\Tests\\": "tests"
+    "name": "phpsa/laravel-api-controller",
+    "description": "A laravel api base controller with basic CRUD mapped to the model ",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "api",
+        "controller"
+    ],
+    "type": "library",
+    "authors": [
+        {
+            "name": "Craig G Smith",
+            "email": "vxdhost@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "laravel/framework": "^10.0|^11.0|^12.0|^13.0"
     },
-    "files": [
-      "vendor/phpunit/phpunit/src/Framework/Assert/Functions.php"
-    ]
-  },
-  "scripts": {
-    "phpunit": "phpunit",
-    "test": "phpunit",
-    "phpstan": "phpstan"
-  },
-  "extra": {
-    "laravel": {
-      "providers": [
-        "Phpsa\\LaravelApiController\\ServiceProvider"
-      ]
+    "require-dev": {
+        "doctrine/dbal": ">=2.3",
+        "dedoc/scramble": "^0.12.6",
+        "mockery/mockery": "^1.0",
+        "larastan/larastan": "^2.0|^3.0|dev-l13",
+        "orchestra/testbench": "^8.0|^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^9.5|^10.0|^12.5.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "Phpsa\\LaravelApiController\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Phpsa\\LaravelApiController\\Tests\\": "tests"
+        },
+        "files": [
+            "vendor/phpunit/phpunit/src/Framework/Assert/Functions.php"
+        ]
+    },
+    "scripts": {
+        "phpunit": "phpunit",
+        "test": "phpunit",
+        "phpstan": "phpstan"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Phpsa\\LaravelApiController\\ServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "optimize-autoloader": true
     }
-  },
-  "config": {
-    "preferred-install": "dist",
-    "sort-packages": true,
-    "optimize-autoloader": true
-  }
 }
